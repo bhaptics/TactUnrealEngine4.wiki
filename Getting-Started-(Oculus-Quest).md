@@ -27,7 +27,26 @@
 
 * In order to connect the bHaptics devices to the Oculus Quest headset, a UI actor is needed to be incorporated to pair the devices with the headset.
 
-#### Example Full UI
+#### 3.1. Example Full UI
 ![Example UI_annotated](https://user-images.githubusercontent.com/12679139/69847418-6707c180-12ba-11ea-8a38-ce3ff9164b20.png)
 
-#### Example Simple UI
+* Example of a full UI which can be found under HapticsManager Content > Blueprints > UMG > AndroidUI > PairingDeviceUI.
+* Begins continually scanning when the UI is expanded, and stops scanning when the UI is closed.
+* Clicking on a device button will find and pair with an available scanned device of that type.
+* More detailed device pairing can be done in the setting panel.
+
+#### 3.2. Example Simple UI
+![SimpleUI](https://user-images.githubusercontent.com/12679139/69848984-ded7eb00-12be-11ea-8c6c-f4a02e033315.jpg)
+
+* Example of a more streamlined UI, which can be found under HapticsManager Content > Blueprints > UMG > AndroidUI > SimpleUIExample.
+* Will only Scan when the scan button is pressed.
+* Devices are labelled based on their position.
+
+#### 3.3. World Space UI
+
+* To use the UI in the game world, navigate to HapticsManager Content > Blueprints and add either the HapticDeviceUI_World_BP blueprint or the SimplePairingUI_World_BP blueprint to the Level.
+* Open up the Player Pawn/Character class.
+* Add a WidgetInteractionComponent to the actor and attach it to the Motion Controller.
+* Add Input events for Press Pointer Key and Release Pointer Key using the Widget Interaction and set the Key for both to be Left Mouse Button.
+
+
