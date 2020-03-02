@@ -49,6 +49,8 @@
 * Add a WidgetInteractionComponent to the actor and attach it to the Motion Controller.
 * Add Input events for Press Pointer Key and Release Pointer Key using the Widget Interaction and set the Key for both to be Left Mouse Button.
 
+* Please check more details here (https://docs.unrealengine.com/en-US/Engine/UMG/HowTo/InWorldWidgetInteraction/index.html)
+
 # 4. UI Customisation
 
 * The UI examples provided by the plugin can all be modified and implemented into new or existing UI frameworks with some considerations.
