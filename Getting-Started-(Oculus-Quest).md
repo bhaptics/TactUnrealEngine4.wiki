@@ -11,6 +11,8 @@
 
 * The bHaptics Plugin requires a minimum SDK Version of at least 18, so ensure both the minimum and target SDKs are above 18.
 
+![image](https://user-images.githubusercontent.com/1837913/76057203-22c44580-5fbc-11ea-81a8-c7ac6c356b97.png)
+
 #### 1.4. To enable Oculus Quest development, add 'Oculus Quest'  to 'Package for Oculus Mobile Devices'.
 
 ![AddOculusSupport](https://user-images.githubusercontent.com/12679139/69845072-8995dc80-12b2-11ea-832b-8d0a5e369d57.PNG)
