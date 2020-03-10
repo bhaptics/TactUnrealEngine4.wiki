@@ -24,16 +24,19 @@
 
 ![image](https://user-images.githubusercontent.com/1837913/76293329-32ad9380-62f4-11ea-81cb-485eafe79d21.png)
 
-* For more detail, please check [Playing Haptic Patterns Section](### Appendix 1. Playing Haptic Patterns)
+* For more detail, please check [Playing Haptic Patterns Section](##Playing-Haptic-Patterns)
 
-### Appendix 1. Playing Haptic Patterns
+### Playing Haptic Patterns
 * Presets can be constructed through using the bHaptics designer at https://designer2.bhaptics.com
 * After signing in, you can create a new project and design a feedback effect for use in the game.
 * In order to use the feedback effect in Unreal, export the feedback file from the Designer, and simply drag and drop the file into your Unreal project, or you can import the files using the import function in the Content Browser.
 * The files will be automatically converted into a UAsset, and you can view the feedback effect's identifying Key, the device it will be played on, and the duration of the effect
 * Example feedback files are given in the Feedback folder in the Plugin's contents directory, to help get you started.
 
-#### Playing Feedback Files
+
+## Appendix
+## Playing Haptic Pattern
+### 1. Playing Feedback Files
 * There are three functions provided for playing the feedback from haptic feedback files: Submit Feedback, Submit Feedback with Intensity and Duration, and Submit Feedback with Transform.
 * To play a given Feedback File, simply call the Submit Feedback function and select the Feedback File to be played.
 * The additional two functions add additional options to the alter the feedback file for any dynamic changes needed.
@@ -42,13 +45,13 @@
      * Both of the above methods also include an AltKey, or Alternative Key, in the case when a submitted feedback file key is already being played. If left blank, the submission call will interrupt the playing feedback and restart it; however if an AltKey is given, the two feedback files will be played together, with the second under the AltKey. This is useful in cases such as when a character is hit twice requiring the same feedback file to be played simultaneously.
 * These functions allow feedback files to be dynamically altered while in-game, while not affecting the file itself, allowing for a single file to be adapted to multiple situations.
 
-### Dots
+### 2. Dots
 * You can also access each individual motor using the SubmitFeedbackUsingDots function, which takes in an array of DotPoints as an input.
 * A DotPoint represents an individual motor in the array, specifying which index the motor is and at what intensity it should vibrate.
 * The index ranges from 0 to 19 for the Tactosy and Tactot devices, 0 to 6 for the tactal, and 0 to 9 for other devices, and moves from left to right.
 * Since the input for this function is an array, you can send multiple dots as a feedback effect at once.
 
-### Paths
+### 3. Paths
 * To give more of a location-specific effect, SubmitFeedbackUsingPaths can be called using the PathPoints structure.
 * PathPoints give the illusion that the feedback is coming from a point between two motors and can be used to make the feedback effect seem more continuous.
 * The structure consists of an X and Y coordinate on the device plane, as well as the intensity of the feedback.
@@ -64,7 +67,6 @@
 * For the Submit Key With Transform, you can consider the torso as a cylinder and project the haptic feedback file onto that. You can then change the horizontal offset by finding the angle offset from the forward vector, and the OffsetY from the height on the cylinder to play. This will help the feedback feel more continuous as it moves from the front to the back or vice versa. You can see the KeyDummy blueprint for an example of how to do this.
 * Some simple examples are provided in the Plugin's Content/Blueprints folder, with Dummies for collision detection examples, as well some simple macro effects in the Macro Effect Library .
 * The ForLoops in blueprints can cause unexpected results with feedback, as it does not natively support delays. A ForLoopWithDelay macro is provided; however, if you are using loops and delays heavily, it is recommended to work in C++ for these functions, or use the designer for the feedback.
-* For further references, you can find our tutorial series at our youtube channel [here](https://www.youtube.com/watch?v=Dy2D4Jnx-Io&t=2s&list=PLfaa78_N6dlvd0Ha0s0Y_LT62-Oqp8N2A&index=3).
 
 ## Contact
 * Official Website: http://www.bhaptics.com/
