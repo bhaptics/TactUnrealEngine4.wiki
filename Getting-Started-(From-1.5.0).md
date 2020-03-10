@@ -26,7 +26,9 @@
 
 * For more detail, please check [Playing Haptic Patterns Section](#Playing-Haptic-Patterns)
 
-### Playing Haptic Patterns
+
+## Appendix
+### Presets
 * Presets can be constructed through using the bHaptics designer at https://designer2.bhaptics.com
 * After signing in, you can create a new project and design a feedback effect for use in the game.
 * In order to use the feedback effect in Unreal, export the feedback file from the Designer, and simply drag and drop the file into your Unreal project, or you can import the files using the import function in the Content Browser.
@@ -34,9 +36,8 @@
 * Example feedback files are given in the Feedback folder in the Plugin's contents directory, to help get you started.
 
 
-## Appendix
-## Playing Haptic Pattern
-### 1. Playing Feedback Files
+### Playing Haptic Pattern
+#### 1. Playing Feedback Files
 * There are three functions provided for playing the feedback from haptic feedback files: Submit Feedback, Submit Feedback with Intensity and Duration, and Submit Feedback with Transform.
 * To play a given Feedback File, simply call the Submit Feedback function and select the Feedback File to be played.
 * The additional two functions add additional options to the alter the feedback file for any dynamic changes needed.
