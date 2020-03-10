@@ -11,19 +11,15 @@
 
 * The bHaptics Plugin requires a minimum SDK Version of at least 18.  For the Quest, minimum version of the SDK is 25, so ensure both the minimum and target SDKs is 25. 
 
-![image](https://user-images.githubusercontent.com/1837913/76057203-22c44580-5fbc-11ea-81a8-c7ac6c356b97.png)
+![image](https://user-images.githubusercontent.com/1837913/76299314-33e3be00-62fe-11ea-91f7-030b70c5d8d1.png)
 
 #### 1.4. To enable Oculus Quest development, add 'Oculus Quest'  to 'Package for Oculus Mobile Devices'.
 
 ![AddOculusSupport](https://user-images.githubusercontent.com/12679139/69845072-8995dc80-12b2-11ea-832b-8d0a5e369d57.PNG)
 
-## 2. Adding Haptic Feedback
+## 2. Adding Haptic Feedback.
 
-#### 2.1. Add HapticManager Component to the Actor in C++ or Blueprints(shown).
-
-![HapticManager](https://user-images.githubusercontent.com/12679139/69845419-fcec1e00-12b3-11ea-88df-51372e164e86.PNG)
-
-#### 2.2. Call the haptic functions using the HapticManager reference (see [Plugin Documentation](https://github.com/bhaptics/TactUnrealEngine4/tree/master/Plugins/HapticsManager/Documentation#how-to-use-the-plugin))
+*  Please check [Getting Started Section](https://github.com/bhaptics/TactUnrealEngine4/wiki/Getting-Started-(From-1.5.0))
 
 # 3. Quest Support
 
