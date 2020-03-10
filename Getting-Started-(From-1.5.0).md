@@ -31,6 +31,9 @@
 ### Presets
 * Presets can be constructed through using the bHaptics designer at https://designer2.bhaptics.com
 * After signing in, you can create a new project and design a feedback effect for use in the game.
+
+![image](https://user-images.githubusercontent.com/1837913/76294821-e9ab0e80-62f6-11ea-8fa7-03dd9012a684.png)
+
 * In order to use the feedback effect in Unreal, export the feedback file from the Designer, and simply drag and drop the file into your Unreal project, or you can import the files using the import function in the Content Browser.
 * The files will be automatically converted into a UAsset, and you can view the feedback effect's identifying Key, the device it will be played on, and the duration of the effect
 * Example feedback files are given in the Feedback folder in the Plugin's contents directory, to help get you started.
@@ -46,13 +49,13 @@
      * Both of the above methods also include an AltKey, or Alternative Key, in the case when a submitted feedback file key is already being played. If left blank, the submission call will interrupt the playing feedback and restart it; however if an AltKey is given, the two feedback files will be played together, with the second under the AltKey. This is useful in cases such as when a character is hit twice requiring the same feedback file to be played simultaneously.
 * These functions allow feedback files to be dynamically altered while in-game, while not affecting the file itself, allowing for a single file to be adapted to multiple situations.
 
-### 2. Dots
+####  2. Dots
 * You can also access each individual motor using the SubmitFeedbackUsingDots function, which takes in an array of DotPoints as an input.
 * A DotPoint represents an individual motor in the array, specifying which index the motor is and at what intensity it should vibrate.
 * The index ranges from 0 to 19 for the Tactosy and Tactot devices, 0 to 6 for the tactal, and 0 to 9 for other devices, and moves from left to right.
 * Since the input for this function is an array, you can send multiple dots as a feedback effect at once.
 
-### 3. Paths
+#### 3. Paths
 * To give more of a location-specific effect, SubmitFeedbackUsingPaths can be called using the PathPoints structure.
 * PathPoints give the illusion that the feedback is coming from a point between two motors and can be used to make the feedback effect seem more continuous.
 * The structure consists of an X and Y coordinate on the device plane, as well as the intensity of the feedback.
@@ -60,7 +63,7 @@
 * Multiple points can be submitted together with the feedback effect.
 
 
-## Tips
+### Tips
 * The bHaptics designer is a great tool for testing effects and trying out ideas, and can help with planning effects you want to create in-game.
 * PathPoints will automatically interpolate between motors, and the intensity will be shared between the two. If this feedback feels too weak for your situation, you can add more points clustered together to increase the feedback effect when interpolated between points.
 * Be careful of naming the feedback effects, as 2 feedback effects with the same name will interrupt each other. Use the IsPlaying function to check if a specifc feedback effect is finished before sending the same feedback effect again, or submit with an AltKey so both feedback files play together.
