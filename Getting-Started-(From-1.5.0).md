@@ -15,12 +15,12 @@
 ![image](https://user-images.githubusercontent.com/1837913/76292732-152bfa00-62f3-11ea-9c59-814646ab9236.png)
 
 ### 4. Now play haptic patterns. 
-* Our functions are static so you can call our function in every blueprint. 
-* Right click in your blueprint and check bhaptics section
+* Provided functions are static so you can use our functions in every blueprint. 
+* Just, right click in your blueprint and check the bhaptics section
 
 ![image](https://user-images.githubusercontent.com/1837913/76293186-f2e6ac00-62f3-11ea-9d28-9b93904cdcc3.png)
 
-* Simple example is as below. 
+* A simple example is as below. `Circle` haptic pattern is created from bHaptics Designer, for more detail, please check [Presets section](#Presets)
 
 ![image](https://user-images.githubusercontent.com/1837913/76293329-32ad9380-62f4-11ea-81cb-485eafe79d21.png)
 
