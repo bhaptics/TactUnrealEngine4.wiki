@@ -24,7 +24,7 @@
 
 ![image](https://user-images.githubusercontent.com/1837913/76293329-32ad9380-62f4-11ea-81cb-485eafe79d21.png)
 
-* For more detail, please check [Playing Haptic Patterns Section](##Playing-Haptic-Patterns)
+* For more detail, please check [Playing Haptic Patterns Section](#Playing-Haptic-Patterns)
 
 ### Playing Haptic Patterns
 * Presets can be constructed through using the bHaptics designer at https://designer2.bhaptics.com
