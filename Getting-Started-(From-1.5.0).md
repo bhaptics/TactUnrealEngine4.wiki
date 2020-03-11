@@ -20,7 +20,9 @@
 
 ![image](https://user-images.githubusercontent.com/1837913/76293186-f2e6ac00-62f3-11ea-9d28-9b93904cdcc3.png)
 
-* A simple example is as below. `Circle` haptic pattern is created from bHaptics Designer, for more detail, please check [Presets section](#Presets)
+* An example below uses `Circle` haptic pattern which is created from bHaptics Designer. For more about the designer, please check [Presets section](#Presets)
+
+If you cannot find `Circle`, please check this [section](https://github.com/bhaptics/TactUnrealEngine4/wiki/Frequently-Asked-Questions#how-to-find-haptics-manager-content) or just drag-and-drop exported files from the designer.
 
 ![image](https://user-images.githubusercontent.com/1837913/76293329-32ad9380-62f4-11ea-81cb-485eafe79d21.png)
 
