@@ -15,8 +15,8 @@
 ![image](https://user-images.githubusercontent.com/1837913/76292732-152bfa00-62f3-11ea-9c59-814646ab9236.png)
 
 ### 4. Now play haptic patterns. 
-* Provided functions are static so you can use our functions in every blueprint. 
-* Just, right click in your blueprint and check the bhaptics section
+* Provided functions are static so you can find our functions in your blueprint. 
+* Just, right click and check the bhaptics section or search with `bhaptics` keyword.
 
 ![image](https://user-images.githubusercontent.com/1837913/76293186-f2e6ac00-62f3-11ea-9d28-9b93904cdcc3.png)
 
