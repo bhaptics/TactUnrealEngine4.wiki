@@ -1,32 +1,38 @@
-## Getting Started 
-### 1. Download the bHaptics Player and Launch 
-* The app can be found at
-   bHaptics webpage: [http://www.bhaptics.com](http://bhaptics.com/download)
+# Getting Started 
+## 1. Download bHaptics player and connect the gears (5min) 
+* https://www.bhaptics.com/support/quickstart/ 
 
-
-![image](https://user-images.githubusercontent.com/1837913/76292347-65568c80-62f2-11ea-991e-079597667c1c.png)
-
-### 2. Download the bHaptics Haptic Manager in UE4 Market place
+## 2. Download the bHaptics Haptic Manager in UE4 Market place
 * [Link](https://www.unrealengine.com/marketplace/ko/product/bhaptics-haptic-manager)
 
-![image](https://user-images.githubusercontent.com/1837913/76292499-b0709f80-62f2-11ea-9aeb-47e0f251c03c.png)
+![gif](https://user-images.githubusercontent.com/1837913/83237517-ff322500-a1cf-11ea-8141-a49752c5831e.gif)
 
-### 3. Enable HapticsManager. After restarting, all the setup is finished. 
-![image](https://user-images.githubusercontent.com/1837913/76292732-152bfa00-62f3-11ea-9c59-814646ab9236.png)
+* `Or` you can also download latest version [here](https://github.com/bhaptics/TactUnrealEngine4/releases/) and paste it your engine's plugins folder. 
+
+## 3. Enable HapticsManager. After restarting, all the setup is finished. 
+
+![gif](https://user-images.githubusercontent.com/1837913/83240434-5c2fda00-a1d4-11ea-9877-e3bf639487b7.gif)
 
 ### 4. Now play haptic patterns. 
 * Provided functions are static so you can find our functions in your blueprint. 
 * Just, right click and check the bhaptics section or search with `bhaptics` keyword.
 
-![image](https://user-images.githubusercontent.com/1837913/76293186-f2e6ac00-62f3-11ea-9d28-9b93904cdcc3.png)
+![gif](https://user-images.githubusercontent.com/1837913/83242153-e1b48980-a1d6-11ea-979d-cce809ff534d.gif)
 
 * An example below uses `Circle` haptic pattern which is created from bHaptics Designer. For more about the designer, please check [Presets section](#Presets)
 
-If you cannot find `Circle`, please check this [section](https://github.com/bhaptics/TactUnrealEngine4/wiki/Frequently-Asked-Questions#how-to-find-haptics-manager-content) or just drag-and-drop exported files from the designer.
+![img](https://user-images.githubusercontent.com/1837913/83241667-212ea600-a1d6-11ea-9755-c295a322fdd0.gif)
 
-![image](https://user-images.githubusercontent.com/1837913/76293329-32ad9380-62f4-11ea-81cb-485eafe79d21.png)
+* If you cannot find `Circle`, please check this [section](https://github.com/bhaptics/TactUnrealEngine4/wiki/Frequently-Asked-Questions#how-to-find-haptics-manager-content) or just drag-and-drop exported files from the designer.
 
-* For more detail, please check [Playing Haptic Patterns Section](#Playing-Haptic-Patterns)
+* You can find over 200 different haptic feedback files/patterns [here](https://codeload.github.com/bhaptics/haptic-guide/zip/master). 
+`Or` you can make your own pattern using bHaptics designer.
+
+```
+Designer https://designer.bhaptics.com
+Tutorial for designer https://youtu.be/Pyq9GHdchzc
+```
+
 
 
 ## Appendix
