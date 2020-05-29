@@ -5,17 +5,17 @@
 
 #### 1.2. Enable the Haptic Manager Plugin with the project.
 
-![HapticPlugin](https://user-images.githubusercontent.com/12679139/69845214-248eb680-12b3-11ea-8e3d-a7a7264e4752.PNG)
+![gif](https://user-images.githubusercontent.com/1837913/83240434-5c2fda00-a1d4-11ea-9877-e3bf639487b7.gif)
 
 #### 1.3. If you have not already, setup for Android development by following the [Android Quick Start Guide](https://docs.unrealengine.com/en-US/Platforms/Mobile/Android/GettingStarted/index.html)
 
 * The bHaptics Plugin requires a minimum SDK Version of at least 18.  For the Quest, minimum version of the SDK is 25, so ensure both the minimum and target SDKs is 25. 
 
-![image](https://user-images.githubusercontent.com/1837913/76299314-33e3be00-62fe-11ea-91f7-030b70c5d8d1.png)
+![image](https://user-images.githubusercontent.com/1837913/83242485-77e8af80-a1d7-11ea-9faf-6c4c4bf33f0b.png)
 
 #### 1.4. To enable Oculus Quest development, add 'Oculus Quest'  to 'Package for Oculus Mobile Devices'.
 
-![AddOculusSupport](https://user-images.githubusercontent.com/12679139/69845072-8995dc80-12b2-11ea-832b-8d0a5e369d57.PNG)
+![img](https://user-images.githubusercontent.com/1837913/83242684-c5651c80-a1d7-11ea-8925-a00646324afb.gif)
 
 ## 2. Adding Haptic Feedback.
 
