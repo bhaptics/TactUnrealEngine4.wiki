@@ -7,7 +7,10 @@
 
 ![gif](https://user-images.githubusercontent.com/1837913/83240434-5c2fda00-a1d4-11ea-9877-e3bf639487b7.gif)
 
-#### 1.3. If you have not already, setup for Android development by following the [Android Quick Start Guide](https://docs.unrealengine.com/en-US/Platforms/Mobile/Android/GettingStarted/index.html)
+#### 1.3. If you have not already, setup for Android development by following the 
+
+* [Android Quick Start Guide](https://docs.unrealengine.com/en-US/Platforms/Mobile/Android/GettingStarted/index.html)
+* [Quest Guide](https://developer.oculus.com/documentation/unreal/unreal-quick-start-guide-quest/)
 
 * The bHaptics Plugin requires a minimum SDK Version of at least 18.  For the Quest, minimum version of the SDK is 25, so ensure both the minimum and target SDKs is 25. 
 
